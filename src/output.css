@@ -422,6 +422,53 @@
     --tw-content: '\201C';
     content: var(--tw-content);
   }
+  .after\:absolute::after {
+    content: var(--tw-content);
+    position: absolute;
+  }
+  .after\:right-0::after {
+    content: var(--tw-content);
+    right: 0px;
+  }
+  .after\:bottom-0::after {
+    content: var(--tw-content);
+    bottom: 0px;
+  }
+  .after\:translate-x-2::after {
+    content: var(--tw-content);
+    --tw-translate-x: calc(var(--spacing) * 2);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .after\:translate-y-2::after {
+    content: var(--tw-content);
+    --tw-translate-y: calc(var(--spacing) * 2);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .after\:transform::after {
+    content: var(--tw-content);
+    transform: var(--tw-rotate-x, ) var(--tw-rotate-y, ) var(--tw-rotate-z, ) var(--tw-skew-x, ) var(--tw-skew-y, );
+  }
+  .after\:font-serif::after {
+    content: var(--tw-content);
+    font-family: var(--font-serif);
+  }
+  .after\:text-9xl::after {
+    content: var(--tw-content);
+    font-size: var(--text-9xl);
+    line-height: var(--tw-leading, var(--text-9xl--line-height));
+  }
+  .after\:text-white::after {
+    content: var(--tw-content);
+    color: var(--color-white);
+  }
+  .after\:opacity-25::after {
+    content: var(--tw-content);
+    opacity: 25%;
+  }
+  .after\:content-\[\'\\201D\'\]::after {
+    --tw-content: '\201D';
+    content: var(--tw-content);
+  }
   @media (hover: hover) {
     .hover\:opacity-90:hover {
       opacity: 90%;
