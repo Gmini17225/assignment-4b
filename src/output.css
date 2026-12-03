@@ -477,9 +477,19 @@
     content: var(--tw-content);
     left: 0px;
   }
+  .after\:-translate-x-2::after {
+    content: var(--tw-content);
+    --tw-translate-x: calc(var(--spacing) * -2);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
   .after\:translate-x-2::after {
     content: var(--tw-content);
     --tw-translate-x: calc(var(--spacing) * 2);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .after\:-translate-y-2::after {
+    content: var(--tw-content);
+    --tw-translate-y: calc(var(--spacing) * -2);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
   .after\:translate-y-2::after {
