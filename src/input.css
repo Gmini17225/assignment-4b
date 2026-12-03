@@ -18,6 +18,21 @@
   }
 }
 
-.open-menu {
+@keyframes close-menu {
+  from {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  to {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+}
+
+.menu-open {
   animation: open-menu 0.5s ease-in-out forwards;
+}
+
+.menu-close {
+  animation: close-menu 0.35s ease-in forwards;
 }
