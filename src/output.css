@@ -624,6 +624,9 @@
     .md\:flex {
       display: flex;
     }
+    .md\:hidden {
+      display: none;
+    }
   }
   @media (prefers-color-scheme: dark) {
     .dark\:border-none {
